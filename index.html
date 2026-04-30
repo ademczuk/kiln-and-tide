@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiln & Tide — Hand-Thrown Ceramics from Coastal Maine</title>
+<style>
+  :root {
+    --cream: #f5f0e8;
+    --terracotta: #c67c5c;
+    --sage: #7a8b6e;
+    --brown: #5c4a3d;
+    --sand: #d4c4a8;
+    --clay: #a86e54;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background: var(--cream);
+    color: var(--brown);
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(180deg, var(--sand) 0%, var(--cream) 100%);
+    text-align: center;
+    padding: 5rem 1rem 3rem;
+  }
+  header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.8rem;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    color: var(--brown);
+  }
+  header p {
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+    color: var(--clay);
+    font-style: italic;
+  }
+  main { max-width: 900px; margin: 0 auto; padding: 2rem 1rem; }
+  section { margin-bottom: 3.5rem; }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--terracotta);
+    margin-bottom: 1.2rem;
+  }
+  .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+  }
+  .product {
+    background: #fff;
+    border-radius: 4px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(92,74,61,0.08);
+  }
+  .product h3 {
+    font-family: Georgia, serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--brown);
+    margin-bottom: 0.3rem;
+  }
+  .product .glaze {
+    font-size: 0.85rem;
+    color: var(--sage);
+    margin-bottom: 0.6rem;
+  }
+  .product .price {
+    font-size: 1rem;
+    color: var(--terracotta);
+    font-weight: 600;
+  }
+  .story {
+    background: #fff;
+    border-left: 4px solid var(--terracotta);
+    padding: 1.5rem 2rem;
+    border-radius: 0 4px 4px 0;
+    box-shadow: 0 2px 8px rgba(92,74,61,0.06);
+  }
+  .story p + p { margin-top: 1rem; }
+  .cta {
+    text-align: center;
+    padding: 2.5rem;
+    background: var(--brown);
+    color: var(--cream);
+    border-radius: 4px;
+  }
+  .cta h2 { color: var(--sand); }
+  .cta a {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1.8rem;
+    background: var(--terracotta);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 3px;
+    font-weight: 500;
+    transition: background 0.2s;
+  }
+  .cta a:hover { background: var(--clay); }
+  footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.85rem;
+    color: var(--sand);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Kiln & Tide</h1>
+  <p>Hand-thrown ceramics from a small studio on the coast of Maine</p>
+</header>
+
+<main>
+
+<section aria-labelledby="pieces-heading">
+  <h2 id="pieces-heading">Current Pieces</h2>
+  <div class="products">
+    <article class="product">
+      <h3>Morning Bowl</h3>
+      <p class="glaze">Sea-mist glaze</p>
+      <p class="price">$48</p>
+    </article>
+    <article class="product">
+      <h3>Tide Mug</h3>
+      <p class="glaze">Iron-rich terracotta</p>
+      <p class="price">$36</p>
+    </article>
+    <article class="product">
+      <h3>Driftwood Vase</h3>
+      <p class="glaze">Salt-kissed satin white</p>
+      <p class="price">$84</p>
+    </article>
+    <article class="product">
+      <h3>Harbor Plate</h3>
+      <p class="glaze">Sage ash over cream</p>
+      <p class="price">$52</p>
+    </article>
+  </div>
+</section>
+
+<section aria-labelledby="story-heading">
+  <h2 id="story-heading">Our Story</h2>
+  <div class="story">
+    <p>Kiln & Tide is the work of two sisters, Maeve and Clara, raised in a drafty farmhouse a stone’s throw from the Atlantic. What started as rainy-day pottery lessons with their grandmother turned into a shared obsession with clay, fire, and the colors of the coast.</p>
+    <p>Every piece is thrown on a wheel in their barn-studio, glazed by hand, and fired in a small gas kiln they rebuilt together during the winter of 2019. No two are identical. The salt air, the fog, the particular mood of a Tuesday morning — it all finds its way into the work.</p>
+  </div>
+</section>
+
+<section class="cta" aria-labelledby="contact-heading">
+  <h2 id="contact-heading">Visit the Studio</h2>
+  <p>We open the kiln most Saturdays. Email us to arrange a time, or ask about a custom piece.</p>
+  <a href="mailto:hello@kilnandtide.com">hello@kilnandtide.com</a>
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Kiln & Tide — Coastal Maine</p>
+</footer>
+
+</body>
+</html>
